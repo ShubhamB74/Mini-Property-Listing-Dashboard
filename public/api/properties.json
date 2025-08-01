@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "name": "Beachfront Villa",
+    "type": "House",
+    "price": 1200000,
+    "location": "Malibu, CA",
+    "description": "Luxury beachfront property with panoramic ocean views.",
+    "image": "/images/1.jpg"
+   },
+  {
+    "id": 2,
+    "name": "Downtown Loft",
+    "type": "Apartment",
+    "price": 750000,
+    "location": "New York, NY",
+    "description": "Modern loft in the heart of Manhattan with city views.",
+    "image": "https://wallpaperaccess.com/full/4722358.jpg"
+
+  },
+  {
+    "id": 3,
+    "name": "Mountain Retreat",
+    "type": "House",
+    "price": 950000,
+    "location": "Aspen, CO",
+    "description": "Cozy cabin with stunning mountain views and modern amenities.",
+    "image":"/images/beach-villa.jpg"
+  }
+]
